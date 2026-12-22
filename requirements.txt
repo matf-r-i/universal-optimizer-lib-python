@@ -11,7 +11,7 @@ coverage==7.13.1
 dask==2026.1.1
 deprecation==2.1.0
 dill==0.4.0
-fsspec==2026.1.0
+fsspec==2026.6.0
 google-api-core==2.29.0
 google-auth==2.47.0
 google-cloud-core==2.5.0
